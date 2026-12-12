@@ -140,6 +140,7 @@ Her kararla birlikte en etkili 3 neden üretilir (özellik nötrleştirme yönte
 
 ## Nasıl çalıştırılır?
 
+Herkese açık Kaggle notebook'u: [Kaggle'da aç](https://www.kaggle.com/code/yigitruzgardilek/account-protection-ai-v5)
 1. [Kaggle](https://www.kaggle.com)'da yeni bir Notebook aç.
 2. **Add Input** ile "Credit Card Fraud Detection" (mlg-ulb) veri setini ekle.
 3. `fraud_detection_v5.py` içeriğini bir hücreye yapıştırıp çalıştır (yaklaşık 2-3 dakika, GPU gerekmez).

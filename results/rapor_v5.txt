@@ -1,0 +1,23 @@
+Gerçek veri: True
+PR-AUC (test): {'Gradient Boosting': np.float64(0.7802858663833524), 'Random Forest': np.float64(0.813299433929382), 'Extra Trees': np.float64(0.8021202128659619), 'Anomali (IsoForest)': np.float64(0.032902068350276086), 'TOPLULUK': np.float64(0.8092214399373686)}
+Topluluk ağırlıkları: (0.3333333333333333, 0.3333333333333333, 0.3333333333333333, 0.0)
+                             islem  saldiri  saldiri_tutari  isabet_%
+1-İZİN VER                   56615       15          2397.8       0.0
+2-EK DOĞRULAMA                 289        6           251.5       2.1
+3-DONDUR + İNSAN İNCELEMESİ     58       54          5079.9      93.1
+Müdahale: 60/75 | gereksiz ek doğrulama 283 | yanlış dondurma 4 | net 4,786
+ATO PR-AUC: 0.880
+                             oturum  saldiri  isabet_%
+1-İZİN VER                    19526        4       0.0
+2-EK DOĞRULAMA                  325       46      14.2
+3-DONDUR + İNSAN İNCELEMESİ     149      143      96.0
+Zamanda kayan ölçüm:
+       islem  saldiri  AP_yeniden_egitilen  AP_bir_kez_egitilen
+dilim                                                          
+1      35601       94                0.795                0.795
+2      35601       35                0.746                0.737
+3      35601       56                0.841                0.812
+4      35601       38                0.734                0.724
+Taklit (alfa, yakalanan%, geçen tutar%): [(0.1, np.float64(80.0), np.float64(31.0)), (0.2, np.float64(82.7), np.float64(30.9)), (0.3, np.float64(81.3), np.float64(31.4)), (0.5, np.float64(69.3), np.float64(35.4)), (0.7, np.float64(36.0), np.float64(56.5))]
+Parçalama (k, yakalanan%, geçen tutar%): [(2, np.float64(81.3), np.float64(30.9)), (5, np.float64(81.3), np.float64(30.9)), (10, np.float64(81.3), np.float64(30.9)), (20, np.float64(82.7), np.float64(30.7))]
+Kalibrasyon: iso {'platt': 0.0024212583430058385, 'log': 0.002749527223276198, 'iso': 0.002256061846880573}

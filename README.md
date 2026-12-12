@@ -140,7 +140,7 @@ Every decision comes with its top-3 reasons (feature neutralisation). For ATO se
 
 ## How to run
 
-1. Open a new notebook on [Kaggle](https://www.kaggle.com).
+1. Open a new notebook on [Kaggle](https://www.kaggle.com/code/yigitruzgardilek/account-protection-ai-v5).
 2. **Add Input** → search "Credit Card Fraud Detection" (mlg-ulb).
 3. Paste the contents of `fraud_detection_v5.py` into a cell and run it (about 2-3 minutes, no GPU).
 4. Outputs (charts and `rapor_v5.txt`) are written to `/kaggle/working`.
